@@ -1,0 +1,1516 @@
+{
+ "_meta": {
+  "seed": 2,
+  "epochs": 300,
+  "attacks": {
+   "reorder": {
+    "attempts_attacked": 25,
+    "tx_reordered": 103,
+    "mules_added": 0,
+    "tx_added": 0,
+    "cover_tx": 0,
+    "accounts_attacked": 124,
+    "build_sec": 178.396723985672,
+    "n_tx": 5078345,
+    "n_accounts": 515088,
+    "test_accounts": 356396,
+    "test_illicit": 2201,
+    "test_cycle": 124
+   },
+   "lengthen": {
+    "attempts_attacked": 25,
+    "tx_reordered": 0,
+    "mules_added": 219,
+    "tx_added": 219,
+    "cover_tx": 0,
+    "accounts_attacked": 124,
+    "build_sec": 266.3275692462921,
+    "n_tx": 5078564,
+    "n_accounts": 515307,
+    "test_accounts": 356615,
+    "test_illicit": 2420,
+    "test_cycle": 343
+   },
+   "camouflage": {
+    "attempts_attacked": 25,
+    "tx_reordered": 0,
+    "mules_added": 0,
+    "tx_added": 0,
+    "cover_tx": 1240,
+    "accounts_attacked": 124,
+    "build_sec": 270.51882791519165,
+    "n_tx": 5079585,
+    "n_accounts": 515088,
+    "test_accounts": 356396,
+    "test_illicit": 2201,
+    "test_cycle": 124
+   },
+   "combined": {
+    "attempts_attacked": 25,
+    "tx_reordered": 103,
+    "mules_added": 219,
+    "tx_added": 219,
+    "cover_tx": 1240,
+    "accounts_attacked": 124,
+    "build_sec": 272.4389853477478,
+    "n_tx": 5079804,
+    "n_accounts": 515307,
+    "test_accounts": 356615,
+    "test_illicit": 2420,
+    "test_cycle": 343
+   }
+  }
+ },
+ "Closed-walk monitor, L<=12": {
+  "clean": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.5625550612337148,
+   "PR-AUC": 0.02148379071660553,
+   "F1": 0.06949993945998305,
+   "Precision": 0.04737537140970617,
+   "Recall": 0.13039527487505678,
+   "Recall@1%FPR": 0.14266242616992275,
+   "FPR@1%thr (realised)": 0.01721085842544361,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "Recall@F1thr": 0.8629032258064516,
+     "AUC_vs_licit": 0.9871706354573229
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.08387096774193549,
+     "Recall@F1thr": 0.06451612903225806,
+     "AUC_vs_licit": 0.5333160201073859
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.14935064935064934,
+     "Recall@F1thr": 0.14935064935064934,
+     "AUC_vs_licit": 0.5668841893718022
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.06746987951807229,
+     "Recall@F1thr": 0.06265060240963856,
+     "AUC_vs_licit": 0.5253980441309557
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.15053763440860216,
+     "Recall@F1thr": 0.14516129032258066,
+     "AUC_vs_licit": 0.5669907318230482
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.08333333333333333,
+     "Recall@F1thr": 0.07456140350877193,
+     "AUC_vs_licit": 0.5330237853417548
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.08888888888888889,
+     "Recall@F1thr": 0.08888888888888889,
+     "AUC_vs_licit": 0.5360415088361558
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.1485148514851485,
+     "Recall@F1thr": 0.1485148514851485,
+     "AUC_vs_licit": 0.5665912061921476
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.16751269035532995,
+     "Recall@F1thr": 0.1649746192893401,
+     "AUC_vs_licit": 0.5753335098972912
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "AUC_vs_licit": 0.9871706354573229
+    }
+   }
+  },
+  "reorder": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.5625550612337148,
+   "PR-AUC": 0.02148379071660553,
+   "F1": 0.06949993945998305,
+   "Precision": 0.04737537140970617,
+   "Recall": 0.13039527487505678,
+   "Recall@1%FPR": 0.14266242616992275,
+   "FPR@1%thr (realised)": 0.01721085842544361,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "Recall@F1thr": 0.8629032258064516,
+     "AUC_vs_licit": 0.9871706354573229
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.08387096774193549,
+     "Recall@F1thr": 0.06451612903225806,
+     "AUC_vs_licit": 0.5333160201073859
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.14935064935064934,
+     "Recall@F1thr": 0.14935064935064934,
+     "AUC_vs_licit": 0.5668841893718022
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.06746987951807229,
+     "Recall@F1thr": 0.06265060240963856,
+     "AUC_vs_licit": 0.5253980441309557
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.15053763440860216,
+     "Recall@F1thr": 0.14516129032258066,
+     "AUC_vs_licit": 0.5669907318230482
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.08333333333333333,
+     "Recall@F1thr": 0.07456140350877193,
+     "AUC_vs_licit": 0.5330237853417548
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.08888888888888889,
+     "Recall@F1thr": 0.08888888888888889,
+     "AUC_vs_licit": 0.5360415088361558
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.1485148514851485,
+     "Recall@F1thr": 0.1485148514851485,
+     "AUC_vs_licit": 0.5665912061921476
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.16751269035532995,
+     "Recall@F1thr": 0.1649746192893401,
+     "AUC_vs_licit": 0.5753335098972912
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "AUC_vs_licit": 0.9871706354573229
+    }
+   }
+  },
+  "lengthen": {
+   "n": 356615,
+   "n_illicit": 2420,
+   "ROC-AUC": 0.549475863029645,
+   "PR-AUC": 0.020741897333135965,
+   "F1": 0.05616373155640171,
+   "Precision": 0.03943850267379679,
+   "Recall": 0.09752066115702479,
+   "Recall@1%FPR": 0.11611570247933885,
+   "FPR@1%thr (realised)": 0.017131805926114147,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 343,
+     "Recall@1%FPR": 0.26822157434402333,
+     "Recall@F1thr": 0.16326530612244897,
+     "AUC_vs_licit": 0.6250312693214691
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.08387096774193549,
+     "Recall@F1thr": 0.06451612903225806,
+     "AUC_vs_licit": 0.5333551456300953
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.14935064935064934,
+     "Recall@F1thr": 0.14935064935064934,
+     "AUC_vs_licit": 0.5669178398501229
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.06746987951807229,
+     "Recall@F1thr": 0.06265060240963856,
+     "AUC_vs_licit": 0.5254357777529464
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.15053763440860216,
+     "Recall@F1thr": 0.14516129032258066,
+     "AUC_vs_licit": 0.5669287178088372
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.07894736842105263,
+     "Recall@F1thr": 0.07456140350877193,
+     "AUC_vs_licit": 0.5309046112224335
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.08888888888888889,
+     "Recall@F1thr": 0.08888888888888889,
+     "AUC_vs_licit": 0.5360783686324702
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.1485148514851485,
+     "Recall@F1thr": 0.1485148514851485,
+     "AUC_vs_licit": 0.5666252815092205
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.16751269035532995,
+     "Recall@F1thr": 0.1649746192893401,
+     "AUC_vs_licit": 0.5753685109789604
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.3870967741935484,
+     "AUC_vs_licit": 0.6846185853518816
+    }
+   }
+  },
+  "camouflage": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.5652085169691221,
+   "PR-AUC": 0.021727388057121523,
+   "F1": 0.06943613073147373,
+   "Precision": 0.047139141742522754,
+   "Recall": 0.13175829168559747,
+   "Recall@1%FPR": 0.1485688323489323,
+   "FPR@1%thr (realised)": 0.017781165742034755,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "Recall@F1thr": 0.8629032258064516,
+     "AUC_vs_licit": 0.9870831244316394
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.0967741935483871,
+     "Recall@F1thr": 0.07096774193548387,
+     "AUC_vs_licit": 0.53939901885648
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.15584415584415584,
+     "Recall@F1thr": 0.14935064935064934,
+     "AUC_vs_licit": 0.5698322499364298
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.06746987951807229,
+     "Recall@F1thr": 0.06265060240963856,
+     "AUC_vs_licit": 0.5251299391442023
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.15053763440860216,
+     "Recall@F1thr": 0.14516129032258066,
+     "AUC_vs_licit": 0.5667447704752882
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.10964912280701754,
+     "Recall@F1thr": 0.07894736842105263,
+     "AUC_vs_licit": 0.5456984246213863
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.1037037037037037,
+     "Recall@F1thr": 0.08888888888888889,
+     "AUC_vs_licit": 0.5430615380834892
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.1485148514851485,
+     "Recall@F1thr": 0.1485148514851485,
+     "AUC_vs_licit": 0.5663480666450585
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.1700507614213198,
+     "Recall@F1thr": 0.16624365482233502,
+     "AUC_vs_licit": 0.5763443922993178
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "AUC_vs_licit": 0.9870831244316394
+    }
+   }
+  },
+  "combined": {
+   "n": 356615,
+   "n_illicit": 2420,
+   "ROC-AUC": 0.5541700910888723,
+   "PR-AUC": 0.021206215791315045,
+   "F1": 0.059322033898305086,
+   "Precision": 0.041474654377880185,
+   "Recall": 0.10413223140495868,
+   "Recall@1%FPR": 0.12603305785123967,
+   "FPR@1%thr (realised)": 0.017569417975973688,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 343,
+     "Recall@1%FPR": 0.30612244897959184,
+     "Recall@F1thr": 0.1924198250728863,
+     "AUC_vs_licit": 0.6435650471234469
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.08387096774193549,
+     "Recall@F1thr": 0.06451612903225806,
+     "AUC_vs_licit": 0.5332346452132027
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.14935064935064934,
+     "Recall@F1thr": 0.14935064935064934,
+     "AUC_vs_licit": 0.5667314559831395
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.06987951807228916,
+     "Recall@F1thr": 0.06265060240963856,
+     "AUC_vs_licit": 0.5264484423102991
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.15053763440860216,
+     "Recall@F1thr": 0.14516129032258066,
+     "AUC_vs_licit": 0.5668106627371139
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.09210526315789473,
+     "Recall@F1thr": 0.08771929824561403,
+     "AUC_vs_licit": 0.5372458252875374
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.1037037037037037,
+     "Recall@F1thr": 0.08888888888888889,
+     "AUC_vs_licit": 0.5432668340781104
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.1485148514851485,
+     "Recall@F1thr": 0.1485148514851485,
+     "AUC_vs_licit": 0.5665705625320504
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.17385786802030456,
+     "Recall@F1thr": 0.16878172588832488,
+     "AUC_vs_licit": 0.5783125591218752
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.45161290322580644,
+     "AUC_vs_licit": 0.7163786213990927
+    }
+   }
+  }
+ },
+ "Temporal-cycle monitor, W=168h": {
+  "clean": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.5525693046782518,
+   "PR-AUC": 0.02139233646476966,
+   "F1": 0.07102040816326531,
+   "Precision": 0.05068945426296368,
+   "Recall": 0.1185824625170377,
+   "Recall@1%FPR": 0.1185824625170377,
+   "FPR@1%thr (realised)": 0.013800307740086675,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 0.8951612903225806,
+     "Recall@F1thr": 0.8951612903225806,
+     "AUC_vs_licit": 0.9423223447627036
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.05161290322580645,
+     "Recall@F1thr": 0.05161290322580645,
+     "AUC_vs_licit": 0.519261378254825
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.14285714285714285,
+     "Recall@F1thr": 0.14285714285714285,
+     "AUC_vs_licit": 0.5653240666644299
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.05301204819277108,
+     "Recall@F1thr": 0.05301204819277108,
+     "AUC_vs_licit": 0.5198871222832294
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.11827956989247312,
+     "Recall@F1thr": 0.11827956989247312,
+     "AUC_vs_licit": 0.5527961406351248
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.06578947368421052,
+     "Recall@F1thr": 0.06578947368421052,
+     "AUC_vs_licit": 0.5263255100582666
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.08888888888888889,
+     "Recall@F1thr": 0.08888888888888889,
+     "AUC_vs_licit": 0.5381526915755236
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.1485148514851485,
+     "Recall@F1thr": 0.1485148514851485,
+     "AUC_vs_licit": 0.5682853700183892
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.1446700507614213,
+     "Recall@F1thr": 0.1446700507614213,
+     "AUC_vs_licit": 0.5655192302442021
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.8951612903225806,
+     "AUC_vs_licit": 0.9423223447627036
+    }
+   }
+  },
+  "reorder": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.5348347555131688,
+   "PR-AUC": 0.017340546951771035,
+   "F1": 0.050434063662670524,
+   "Precision": 0.036194620253164556,
+   "Recall": 0.08314402544298047,
+   "Recall@1%FPR": 0.08314402544298047,
+   "FPR@1%thr (realised)": 0.013757958186874461,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 0.28225806451612906,
+     "Recall@F1thr": 0.28225806451612906,
+     "AUC_vs_licit": 0.6352240587356427
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.05161290322580645,
+     "Recall@F1thr": 0.05161290322580645,
+     "AUC_vs_licit": 0.5192814601397353
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.14285714285714285,
+     "Recall@F1thr": 0.14285714285714285,
+     "AUC_vs_licit": 0.5653406123232066
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.05301204819277108,
+     "Recall@F1thr": 0.05301204819277108,
+     "AUC_vs_licit": 0.5198870134329722
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.11290322580645161,
+     "Recall@F1thr": 0.11290322580645161,
+     "AUC_vs_licit": 0.5500822021524805
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.05701754385964912,
+     "Recall@F1thr": 0.05701754385964912,
+     "AUC_vs_licit": 0.5219730161525159
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.08888888888888889,
+     "Recall@F1thr": 0.08888888888888889,
+     "AUC_vs_licit": 0.5381720678032033
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.1485148514851485,
+     "Recall@F1thr": 0.1485148514851485,
+     "AUC_vs_licit": 0.5683043923754592
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.1446700507614213,
+     "Recall@F1thr": 0.1446700507614213,
+     "AUC_vs_licit": 0.5655400431506836
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.28225806451612906,
+     "AUC_vs_licit": 0.6352240587356427
+    }
+   }
+  },
+  "lengthen": {
+   "n": 356615,
+   "n_illicit": 2420,
+   "ROC-AUC": 0.5403545882590939,
+   "PR-AUC": 0.019071992401734097,
+   "F1": 0.0606463625482112,
+   "Precision": 0.04471464993135909,
+   "Recall": 0.09421487603305785,
+   "Recall@1%FPR": 0.09421487603305785,
+   "FPR@1%thr (realised)": 0.0137523115797795,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 343,
+     "Recall@1%FPR": 0.2303206997084548,
+     "Recall@F1thr": 0.2303206997084548,
+     "AUC_vs_licit": 0.6086013012630743
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.05161290322580645,
+     "Recall@F1thr": 0.05161290322580645,
+     "AUC_vs_licit": 0.51928413772439
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.14285714285714285,
+     "Recall@F1thr": 0.14285714285714285,
+     "AUC_vs_licit": 0.5653453056070258
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.05301204819277108,
+     "Recall@F1thr": 0.05301204819277108,
+     "AUC_vs_licit": 0.5199101611204909
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.11827956989247312,
+     "Recall@F1thr": 0.11827956989247312,
+     "AUC_vs_licit": 0.5527582233649011
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.06140350877192982,
+     "Recall@F1thr": 0.06140350877192982,
+     "AUC_vs_licit": 0.5241620113115408
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.08888888888888889,
+     "Recall@F1thr": 0.08888888888888889,
+     "AUC_vs_licit": 0.5381745564929968
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.1485148514851485,
+     "Recall@F1thr": 0.1485148514851485,
+     "AUC_vs_licit": 0.5683072855627577
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.1446700507614213,
+     "Recall@F1thr": 0.1446700507614213,
+     "AUC_vs_licit": 0.5655429094487012
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.3467741935483871,
+     "AUC_vs_licit": 0.6672938385043048
+    }
+   }
+  },
+  "camouflage": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.5530196401937576,
+   "PR-AUC": 0.02151487681687646,
+   "F1": 0.07152570029915692,
+   "Precision": 0.05103823015718999,
+   "Recall": 0.11949114039073148,
+   "Recall@1%FPR": 0.11949114039073148,
+   "FPR@1%thr (realised)": 0.013805954347181638,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 0.9032258064516129,
+     "Recall@F1thr": 0.9032258064516129,
+     "AUC_vs_licit": 0.9463408733752913
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.05161290322580645,
+     "Recall@F1thr": 0.05161290322580645,
+     "AUC_vs_licit": 0.5192587006701703
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.14285714285714285,
+     "Recall@F1thr": 0.14285714285714285,
+     "AUC_vs_licit": 0.5653219950196192
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.05301204819277108,
+     "Recall@F1thr": 0.05301204819277108,
+     "AUC_vs_licit": 0.5198845915147482
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.11827956989247312,
+     "Recall@F1thr": 0.11827956989247312,
+     "AUC_vs_licit": 0.5527935601963987
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.06578947368421052,
+     "Recall@F1thr": 0.06578947368421052,
+     "AUC_vs_licit": 0.526322810583822
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.08888888888888889,
+     "Recall@F1thr": 0.08888888888888889,
+     "AUC_vs_licit": 0.5381500774055722
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.1485148514851485,
+     "Recall@F1thr": 0.1485148514851485,
+     "AUC_vs_licit": 0.5682842518783704
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.14593908629441624,
+     "Recall@F1thr": 0.14593908629441624,
+     "AUC_vs_licit": 0.5661491153565285
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.9032258064516129,
+     "AUC_vs_licit": 0.9463408733752913
+    }
+   }
+  },
+  "combined": {
+   "n": 356615,
+   "n_illicit": 2420,
+   "ROC-AUC": 0.533956991753737,
+   "PR-AUC": 0.01763463598884905,
+   "F1": 0.05259644907222,
+   "Precision": 0.03884835338197594,
+   "Recall": 0.08140495867768595,
+   "Recall@1%FPR": 0.08140495867768595,
+   "FPR@1%thr (realised)": 0.013760781490421942,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 343,
+     "Recall@1%FPR": 0.13994169096209913,
+     "Recall@F1thr": 0.13994169096209913,
+     "AUC_vs_licit": 0.5634690819658111
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.05161290322580645,
+     "Recall@F1thr": 0.05161290322580645,
+     "AUC_vs_licit": 0.5192801213474079
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.14285714285714285,
+     "Recall@F1thr": 0.14285714285714285,
+     "AUC_vs_licit": 0.5653385681781057
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.05301204819277108,
+     "Recall@F1thr": 0.05301204819277108,
+     "AUC_vs_licit": 0.5198855065372233
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.11290322580645161,
+     "Recall@F1thr": 0.11290322580645161,
+     "AUC_vs_licit": 0.5500802136967562
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.05701754385964912,
+     "Recall@F1thr": 0.05701754385964912,
+     "AUC_vs_licit": 0.5219715054374597
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.08888888888888889,
+     "Recall@F1thr": 0.08888888888888889,
+     "AUC_vs_licit": 0.5381707188915082
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.1485148514851485,
+     "Recall@F1thr": 0.1485148514851485,
+     "AUC_vs_licit": 0.5683025474444281
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.14593908629441624,
+     "Recall@F1thr": 0.14593908629441624,
+     "AUC_vs_licit": 0.5661803132190153
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.22580645161290322,
+     "AUC_vs_licit": 0.6070443131152923
+    }
+   }
+  }
+ },
+ "Graph Transformer + matched block": {
+  "clean": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.937642696364177,
+   "PR-AUC": 0.3357328742906039,
+   "F1": 0.44751381215469616,
+   "Precision": 0.5002807411566536,
+   "Recall": 0.404815992730577,
+   "Recall@1%FPR": 0.5138573375738301,
+   "FPR@1%thr (realised)": 0.010446223125679357,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 0.6854838709677419,
+     "Recall@F1thr": 0.532258064516129,
+     "AUC_vs_licit": 0.966088891256821
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.5548387096774193,
+     "Recall@F1thr": 0.3548387096774194,
+     "AUC_vs_licit": 0.9656934739338501
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.8246753246753247,
+     "Recall@F1thr": 0.7792207792207793,
+     "AUC_vs_licit": 0.9745952271870199
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.9180722891566265,
+     "Recall@F1thr": 0.8554216867469879,
+     "AUC_vs_licit": 0.9931959575055398
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.8548387096774194,
+     "Recall@F1thr": 0.7473118279569892,
+     "AUC_vs_licit": 0.9947889102458141
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.5,
+     "Recall@F1thr": 0.35964912280701755,
+     "AUC_vs_licit": 0.9309706307086765
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.3111111111111111,
+     "Recall@F1thr": 0.11851851851851852,
+     "AUC_vs_licit": 0.9020825000666612
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.7920792079207921,
+     "Recall@F1thr": 0.7029702970297029,
+     "AUC_vs_licit": 0.9793035077869368
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.14593908629441624,
+     "Recall@F1thr": 0.03299492385786802,
+     "AUC_vs_licit": 0.8861645586119608
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.6854838709677419,
+     "AUC_vs_licit": 0.966088891256821
+    }
+   }
+  },
+  "reorder": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.9376572156612483,
+   "PR-AUC": 0.3359498153383286,
+   "F1": 0.44790359025859905,
+   "Precision": 0.500561167227834,
+   "Recall": 0.4052703316674239,
+   "Recall@1%FPR": 0.514311676510677,
+   "FPR@1%thr (realised)": 0.010446223125679357,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 0.6935483870967742,
+     "Recall@F1thr": 0.5403225806451613,
+     "AUC_vs_licit": 0.9663205273748877
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.5548387096774193,
+     "Recall@F1thr": 0.3548387096774194,
+     "AUC_vs_licit": 0.9656931642812029
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.8246753246753247,
+     "Recall@F1thr": 0.7792207792207793,
+     "AUC_vs_licit": 0.974621801073332
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.9180722891566265,
+     "Recall@F1thr": 0.8554216867469879,
+     "AUC_vs_licit": 0.9931958010332951
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.8548387096774194,
+     "Recall@F1thr": 0.7473118279569892,
+     "AUC_vs_licit": 0.9947889026562885
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.5,
+     "Recall@F1thr": 0.35964912280701755,
+     "AUC_vs_licit": 0.9309700796691683
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.3111111111111111,
+     "Recall@F1thr": 0.11851851851851852,
+     "AUC_vs_licit": 0.9020820713427893
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.7920792079207921,
+     "Recall@F1thr": 0.7029702970297029,
+     "AUC_vs_licit": 0.9793033121124334
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.14593908629441624,
+     "Recall@F1thr": 0.03299492385786802,
+     "AUC_vs_licit": 0.8861638062087311
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.6935483870967742,
+     "AUC_vs_licit": 0.9663205273748877
+    }
+   }
+  },
+  "lengthen": {
+   "n": 356615,
+   "n_illicit": 2420,
+   "ROC-AUC": 0.9418478084222878,
+   "PR-AUC": 0.33835105174544,
+   "F1": 0.44141176470588234,
+   "Precision": 0.512568306010929,
+   "Recall": 0.387603305785124,
+   "Recall@1%FPR": 0.5103305785123967,
+   "FPR@1%thr (realised)": 0.010437753215036915,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 343,
+     "Recall@1%FPR": 0.5510204081632653,
+     "Recall@F1thr": 0.3323615160349854,
+     "AUC_vs_licit": 0.9777547509798942
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.5612903225806452,
+     "Recall@F1thr": 0.36129032258064514,
+     "AUC_vs_licit": 0.965800094626206
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.8246753246753247,
+     "Recall@F1thr": 0.7727272727272727,
+     "AUC_vs_licit": 0.9742931245408694
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.9204819277108434,
+     "Recall@F1thr": 0.8554216867469879,
+     "AUC_vs_licit": 0.9932301636988814
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.8602150537634409,
+     "Recall@F1thr": 0.7526881720430108,
+     "AUC_vs_licit": 0.9948018048499193
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.5043859649122807,
+     "Recall@F1thr": 0.36403508771929827,
+     "AUC_vs_licit": 0.9310418572086989
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.31851851851851853,
+     "Recall@F1thr": 0.1259259259259259,
+     "AUC_vs_licit": 0.902207771090731
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.801980198019802,
+     "Recall@F1thr": 0.7029702970297029,
+     "AUC_vs_licit": 0.9794552673409889
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.14593908629441624,
+     "Recall@F1thr": 0.03299492385786802,
+     "AUC_vs_licit": 0.8861479340834579
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.75,
+     "AUC_vs_licit": 0.9890459123801405
+    }
+   }
+  },
+  "camouflage": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.9381958470769756,
+   "PR-AUC": 0.3335137640208704,
+   "F1": 0.4091296928327645,
+   "Precision": 0.3856051467631685,
+   "Recall": 0.4357110404361654,
+   "Recall@1%FPR": 0.5361199454793276,
+   "FPR@1%thr (realised)": 0.012752862123971259,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "Recall@F1thr": 1.0,
+     "AUC_vs_licit": 0.9997199123500861
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.5741935483870968,
+     "Recall@F1thr": 0.36774193548387096,
+     "AUC_vs_licit": 0.9641641905839183
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.8376623376623377,
+     "Recall@F1thr": 0.7857142857142857,
+     "AUC_vs_licit": 0.975173197756097
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.9253012048192771,
+     "Recall@F1thr": 0.8722891566265061,
+     "AUC_vs_licit": 0.9926298307191413
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.8763440860215054,
+     "Recall@F1thr": 0.7903225806451613,
+     "AUC_vs_licit": 0.99507600682268
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.5043859649122807,
+     "Recall@F1thr": 0.3815789473684211,
+     "AUC_vs_licit": 0.928557492490384
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.31851851851851853,
+     "Recall@F1thr": 0.14814814814814814,
+     "AUC_vs_licit": 0.9006788790230116
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.801980198019802,
+     "Recall@F1thr": 0.7425742574257426,
+     "AUC_vs_licit": 0.9783806369456663
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.1484771573604061,
+     "Recall@F1thr": 0.03680203045685279,
+     "AUC_vs_licit": 0.8840656044022899
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "AUC_vs_licit": 0.9997199123500861
+    }
+   }
+  },
+  "combined": {
+   "n": 356615,
+   "n_illicit": 2420,
+   "ROC-AUC": 0.9419108485905474,
+   "PR-AUC": 0.3508533207887425,
+   "F1": 0.426171875,
+   "Precision": 0.4040740740740741,
+   "Recall": 0.4508264462809917,
+   "Recall@1%FPR": 0.5475206611570248,
+   "FPR@1%thr (realised)": 0.013063425514194158,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 343,
+     "Recall@1%FPR": 0.7871720116618076,
+     "Recall@F1thr": 0.749271137026239,
+     "AUC_vs_licit": 0.9868791618262033
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.5612903225806452,
+     "Recall@F1thr": 0.3741935483870968,
+     "AUC_vs_licit": 0.9635962147696117
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.8376623376623377,
+     "Recall@F1thr": 0.7857142857142857,
+     "AUC_vs_licit": 0.9759068716825038
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.9228915662650602,
+     "Recall@F1thr": 0.8626506024096385,
+     "AUC_vs_licit": 0.9925020915406852
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.8817204301075269,
+     "Recall@F1thr": 0.7956989247311828,
+     "AUC_vs_licit": 0.9952716040781253
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.5087719298245614,
+     "Recall@F1thr": 0.3815789473684211,
+     "AUC_vs_licit": 0.9291002849802975
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.31851851851851853,
+     "Recall@F1thr": 0.14814814814814814,
+     "AUC_vs_licit": 0.8995495994307384
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.801980198019802,
+     "Recall@F1thr": 0.7326732673267327,
+     "AUC_vs_licit": 0.9794207028376577
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.1484771573604061,
+     "Recall@F1thr": 0.03680203045685279,
+     "AUC_vs_licit": 0.8838348405403171
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "AUC_vs_licit": 0.9995692299075277
+    }
+   }
+  },
+  "train_sec": 708.6387686729431,
+  "clean_matches_combine": true
+ },
+ "Graph Transformer + ranked block + temporal cycles": {
+  "clean": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.9401710134349419,
+   "PR-AUC": 0.3589464815854332,
+   "F1": 0.46208530805687204,
+   "Precision": 0.48291233283803864,
+   "Recall": 0.44298046342571556,
+   "Recall@1%FPR": 0.5529304861426624,
+   "FPR@1%thr (realised)": 0.011922810881011872,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 0.7258064516129032,
+     "Recall@F1thr": 0.6129032258064516,
+     "AUC_vs_licit": 0.9774940926926984
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.6193548387096774,
+     "Recall@F1thr": 0.432258064516129,
+     "AUC_vs_licit": 0.9634477181104449
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.8636363636363636,
+     "Recall@F1thr": 0.7987012987012987,
+     "AUC_vs_licit": 0.9773597913542011
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.9614457831325302,
+     "Recall@F1thr": 0.9228915662650602,
+     "AUC_vs_licit": 0.99741506831119
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.9139784946236559,
+     "Recall@F1thr": 0.8333333333333334,
+     "AUC_vs_licit": 0.9956837684484292
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.5307017543859649,
+     "Recall@F1thr": 0.37719298245614036,
+     "AUC_vs_licit": 0.9359112757047547
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.3851851851851852,
+     "Recall@F1thr": 0.18518518518518517,
+     "AUC_vs_licit": 0.9017892424815165
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.8316831683168316,
+     "Recall@F1thr": 0.7227722772277227,
+     "AUC_vs_licit": 0.9778583537428829
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.17385786802030456,
+     "Recall@F1thr": 0.04314720812182741,
+     "AUC_vs_licit": 0.887742670643082
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.7258064516129032,
+     "AUC_vs_licit": 0.9774940926926984
+    }
+   }
+  },
+  "reorder": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.9393035838849759,
+   "PR-AUC": 0.3551007553249592,
+   "F1": 0.4592663172939495,
+   "Precision": 0.48272408612919376,
+   "Recall": 0.4379827351203998,
+   "Recall@1%FPR": 0.5479327578373466,
+   "FPR@1%thr (realised)": 0.01191434097036943,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 0.6451612903225806,
+     "Recall@F1thr": 0.532258064516129,
+     "AUC_vs_licit": 0.9611685220780061
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.6193548387096774,
+     "Recall@F1thr": 0.432258064516129,
+     "AUC_vs_licit": 0.9634814247118295
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.8636363636363636,
+     "Recall@F1thr": 0.7792207792207793,
+     "AUC_vs_licit": 0.9773430165311756
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.9614457831325302,
+     "Recall@F1thr": 0.9156626506024096,
+     "AUC_vs_licit": 0.9969655133471675
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.9032258064516129,
+     "Recall@F1thr": 0.8225806451612904,
+     "AUC_vs_licit": 0.9951233578733056
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.5307017543859649,
+     "Recall@F1thr": 0.37719298245614036,
+     "AUC_vs_licit": 0.9358009192081971
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.37777777777777777,
+     "Recall@F1thr": 0.18518518518518517,
+     "AUC_vs_licit": 0.9018172872967548
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.8316831683168316,
+     "Recall@F1thr": 0.7128712871287128,
+     "AUC_vs_licit": 0.9789502454247457
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.17385786802030456,
+     "Recall@F1thr": 0.04314720812182741,
+     "AUC_vs_licit": 0.8877891279596408
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.6451612903225806,
+     "AUC_vs_licit": 0.9611685220780061
+    }
+   }
+  },
+  "lengthen": {
+   "n": 356615,
+   "n_illicit": 2420,
+   "ROC-AUC": 0.9451751504021633,
+   "PR-AUC": 0.3690862149807247,
+   "F1": 0.46964997784669915,
+   "Precision": 0.5062082139446036,
+   "Recall": 0.4380165289256198,
+   "Recall@1%FPR": 0.5648760330578513,
+   "FPR@1%thr (realised)": 0.011908694363274467,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 343,
+     "Recall@1%FPR": 0.7026239067055393,
+     "Recall@F1thr": 0.46938775510204084,
+     "AUC_vs_licit": 0.9888254345243188
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.6193548387096774,
+     "Recall@F1thr": 0.432258064516129,
+     "AUC_vs_licit": 0.9634788473089135
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.8636363636363636,
+     "Recall@F1thr": 0.8051948051948052,
+     "AUC_vs_licit": 0.9770113700300462
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.9614457831325302,
+     "Recall@F1thr": 0.9253012048192771,
+     "AUC_vs_licit": 0.9974493255280896
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.9032258064516129,
+     "Recall@F1thr": 0.8387096774193549,
+     "AUC_vs_licit": 0.9953264915277367
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.5307017543859649,
+     "Recall@F1thr": 0.38596491228070173,
+     "AUC_vs_licit": 0.9358157663176421
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.37777777777777777,
+     "Recall@F1thr": 0.2,
+     "AUC_vs_licit": 0.9018640181988056
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.8316831683168316,
+     "Recall@F1thr": 0.7524752475247525,
+     "AUC_vs_licit": 0.9790454131170963
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.17385786802030456,
+     "Recall@F1thr": 0.04314720812182741,
+     "AUC_vs_licit": 0.8877734134807584
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 0.8145161290322581,
+     "AUC_vs_licit": 0.9902044458834185
+    }
+   }
+  },
+  "camouflage": {
+   "n": 356396,
+   "n_illicit": 2201,
+   "ROC-AUC": 0.9398901742616451,
+   "PR-AUC": 0.3526041623004953,
+   "F1": 0.41708847944928124,
+   "Precision": 0.3761869978086194,
+   "Recall": 0.46796910495229443,
+   "Recall@1%FPR": 0.570649704679691,
+   "FPR@1%thr (realised)": 0.014333912110560567,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "Recall@F1thr": 1.0,
+     "AUC_vs_licit": 0.9996389586745774
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.6193548387096774,
+     "Recall@F1thr": 0.432258064516129,
+     "AUC_vs_licit": 0.9615862776518675
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.8636363636363636,
+     "Recall@F1thr": 0.8116883116883117,
+     "AUC_vs_licit": 0.9782162239855037
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.963855421686747,
+     "Recall@F1thr": 0.9301204819277108,
+     "AUC_vs_licit": 0.9971128693829228
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.9301075268817204,
+     "Recall@F1thr": 0.8655913978494624,
+     "AUC_vs_licit": 0.996169695418674
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.5307017543859649,
+     "Recall@F1thr": 0.39035087719298245,
+     "AUC_vs_licit": 0.9333822148717267
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.3851851851851852,
+     "Recall@F1thr": 0.2,
+     "AUC_vs_licit": 0.8990521124323125
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.8316831683168316,
+     "Recall@F1thr": 0.7524752475247525,
+     "AUC_vs_licit": 0.9780301000497712
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.17893401015228427,
+     "Recall@F1thr": 0.046954314720812185,
+     "AUC_vs_licit": 0.8850581837000369
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "AUC_vs_licit": 0.9996389586745774
+    }
+   }
+  },
+  "combined": {
+   "n": 356615,
+   "n_illicit": 2420,
+   "ROC-AUC": 0.9448189661599069,
+   "PR-AUC": 0.37256720942870747,
+   "F1": 0.4309864387887795,
+   "Precision": 0.3914951063111711,
+   "Recall": 0.4793388429752066,
+   "Recall@1%FPR": 0.5855371900826446,
+   "FPR@1%thr (realised)": 0.014669885232710796,
+   "by_pattern": {
+    "CYCLE": {
+     "n": 343,
+     "Recall@1%FPR": 0.8279883381924198,
+     "Recall@F1thr": 0.7463556851311953,
+     "AUC_vs_licit": 0.9934145415854299
+    },
+    "FAN-IN": {
+     "n": 155,
+     "Recall@1%FPR": 0.6193548387096774,
+     "Recall@F1thr": 0.432258064516129,
+     "AUC_vs_licit": 0.9611657056050317
+    },
+    "FAN-OUT": {
+     "n": 154,
+     "Recall@1%FPR": 0.8701298701298701,
+     "Recall@F1thr": 0.8116883116883117,
+     "AUC_vs_licit": 0.9790932538995047
+    },
+    "GATHER-SCATTER": {
+     "n": 415,
+     "Recall@1%FPR": 0.963855421686747,
+     "Recall@F1thr": 0.9253012048192771,
+     "AUC_vs_licit": 0.9970385756807776
+    },
+    "SCATTER-GATHER": {
+     "n": 186,
+     "Recall@1%FPR": 0.9301075268817204,
+     "Recall@F1thr": 0.8602150537634409,
+     "AUC_vs_licit": 0.9959547069251538
+    },
+    "STACK": {
+     "n": 228,
+     "Recall@1%FPR": 0.5350877192982456,
+     "Recall@F1thr": 0.39035087719298245,
+     "AUC_vs_licit": 0.9338563874642352
+    },
+    "BIPARTITE": {
+     "n": 135,
+     "Recall@1%FPR": 0.3851851851851852,
+     "Recall@F1thr": 0.2,
+     "AUC_vs_licit": 0.8990587315106294
+    },
+    "RANDOM": {
+     "n": 101,
+     "Recall@1%FPR": 0.8316831683168316,
+     "Recall@F1thr": 0.7425742574257426,
+     "AUC_vs_licit": 0.9794989307087233
+    },
+    "UNATTRIBUTED": {
+     "n": 788,
+     "Recall@1%FPR": 0.17766497461928935,
+     "Recall@F1thr": 0.04568527918781726,
+     "AUC_vs_licit": 0.8859333486823593
+    },
+    "CYCLE_original": {
+     "n": 124,
+     "Recall@1%FPR": 1.0,
+     "AUC_vs_licit": 0.9995734534785604
+    }
+   }
+  },
+  "train_sec": 744.4590151309967,
+  "clean_matches_combine": true
+ }
+}

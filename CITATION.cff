@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "tgrad-amlworld: drift-invariant cycle features for account-level money-laundering detection on AMLworld (code and results)"
+title: "tgrad-amlworld: T-GRAD cycle features for graph neural network money-laundering detectors on AMLworld, with an evasion analysis (code and results)"
 type: software
 license: MIT
 repository-code: "https://github.com/profmcdan/tgrad-amlworld"

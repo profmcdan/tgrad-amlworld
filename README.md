@@ -3,8 +3,8 @@
 Code and results for the paper
 
 > D. T. Ale, E. O. Ogunti, S. A. Oyetunji, A. A. Ponnle and K. B. Adedeji,
-> *Drift-Invariant Cycle Features for Account-Level Money-Laundering Detection: A Pre-Specified
-> Evaluation of T-GRAD on AMLworld*, manuscript, 2026.
+> *Cycle Evidence for Graph Neural Network Money-Laundering Detectors: Drift-Invariant T-GRAD
+> Features under Pre-Specified Confirmation and Evasion*, manuscript, 2026.
 
 Graph neural networks (GNNs) cannot count cycles, yet cyclic layering is a core money-laundering
 pattern. This repository evaluates whether per-account cycle statistics from the T-GRAD detector,
@@ -22,7 +22,10 @@ benchmark (Altman et al., NeurIPS 2023). It contains:
 - the **evaluation**: six model families (MLP, GCN, GraphSAGE, GAT, GIN, Graph Transformer) with
   attributes only, a matched structural block and the T-GRAD block; development on HI-Small and
   LI-Small; confirmation on HI-Medium and LI-Medium with every setting and six claims fixed before
-  those runs.
+  those runs;
+- an **evasion analysis** on HI-Small and LI-Small: four attacks that change only the launderers'
+  test-window transfers (reorder, lengthen, camouflage, combined), against models trained on clean
+  data.
 
 ## Main results
 
@@ -39,6 +42,11 @@ Of the six claims fixed before the confirmation runs, five hold (C2, C3, D1, D2,
 a GNN given the T-GRAD features has a higher PR-AUC than the matched Graph Transformer (+8% to
 +40%), with ROC-AUC within 0.003 or higher; recall at a 1% false-positive rate does not improve.
 
+Under evasion (`results/<NAME>/attack_summary.json`), each training-free monitor is defeated by the
+attack aimed at it, while T-GRAD + Graph Transformer keeps a higher PR-AUC than the matched Graph
+Transformer under every attack on both sets. Reordering removes its advantage in recall of the
+original cycle accounts on HI-Small.
+
 ## Layout
 
 ```
@@ -54,6 +62,7 @@ scripts/ibm_aml_ablation.py         one feature group at a time, rank-scaled blo
 scripts/ibm_aml_aggregate_improve.py results/<NAME>/improve_tables.md
 scripts/ibm_aml_combine.py          Graph Transformer with T-GRAD features, and fusion with the monitor
 scripts/ibm_aml_confirm.py          confirmation runs on HI-Medium (claims C1-C3) and LI-Medium (D1-D3)
+scripts/ibm_aml_attacks.py          evasion attacks on the test window, and the two monitors and two Graph Transformers under them
 scripts/coverage_by_length.py       share of accounts on a closed walk of length <= L, L = 2..12
 scripts/paper_tables.py             every table and figure of the paper, from results/ (no training)
 src/tgrad/                          monitor, detectors and models, copied unchanged from
@@ -134,6 +143,18 @@ for s in 0 1 2; do python scripts/ibm_aml_confirm.py models --name $NAME --seed 
 python scripts/ibm_aml_confirm.py table --name $NAME       # plan C for HI-Medium, D for LI-Medium
 ```
 
+**Evasion attacks** (`NAME` = `HI-Small`, then `LI-Small`; needs the development-set stages above;
+run at most two seeds at once on 36 GB):
+
+```bash
+for A in reorder lengthen camouflage combined; do python scripts/ibm_aml_attacks.py prepare --name $NAME --attack $A; done
+for s in 0 1 2; do python scripts/ibm_aml_attacks.py models --name $NAME --seed $s; done
+python scripts/ibm_aml_attacks.py table --name $NAME      # results/$NAME/attack_summary.json
+```
+
+The `models` stage checks that its clean run matches `combine_seed<s>.json` and also writes the test
+scores to `attack_scores_seed<s>.npz` (about 20 MB each, git-ignored).
+
 Finally `python scripts/coverage_by_length.py` and `python scripts/paper_tables.py`.
 
 ## Protocol in brief
@@ -151,7 +172,7 @@ stopping, seeds 0, 1, 2.
 
 - `scripts/paper_tables.py` reproduces every number of the paper's tables from `results/`.
 - The aggregation scripts (`ibm_aml_aggregate.py`, `ibm_aml_aggregate_improve.py`,
-  `ibm_aml_combine.py table`, `ibm_aml_confirm.py table`) regenerate the shipped summaries from the
+  `ibm_aml_combine.py table`, `ibm_aml_confirm.py table`, `ibm_aml_attacks.py table`) regenerate the shipped summaries from the
   per-seed files byte for byte.
 - A fresh copy containing only this repository's code and the raw HI-Small files was run from
   scratch (prepare, snapshots, `ibm_aml_models.py --seed 0`). The decay-constant selection, the
